@@ -1,0 +1,34 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ShopEasy - E-Commerce</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🛒 ShopEasy</h1>
+    <button onclick="toggleCart()">Cart</button>
+    <button onclick="toggleWishlist()">Wishlist</button>
+</header>
+
+<!-- PRODUCTS -->
+<section id="products"></section>
+
+<!-- CART -->
+<section class="panel" id="cartPanel">
+    <h2>🛒 Cart Items</h2>
+    <div id="cartItems"></div>
+</section>
+
+<!-- WISHLIST -->
+<section class="panel" id="wishlistPanel">
+    <h2>❤️ Wishlist</h2>
+    <div id="wishlistItems"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
